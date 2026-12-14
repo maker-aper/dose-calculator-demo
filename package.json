@@ -1,0 +1,15 @@
+{
+  "name": "dose-calculator-demo",
+  "version": "1.0.0",
+  "description": "Fictional insulin-dose calculator used for a Ketryx onboarding exercise. Not a real medical device.",
+  "main": "src/index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "zod": "3.23.8",
+    "date-fns": "3.6.0"
+  }
+}
